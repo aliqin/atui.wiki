@@ -12,7 +12,7 @@
 
 ## test:
 * [ ] 代码覆盖率测试
-* [ ] 接入travis-ci
+* [x] 接入travis-ci
 
 ## optimization
 * [ ] 分组件引入开发体验优化
