@@ -1,6 +1,5 @@
 ## components:
 * [x] 基于vue2.0升级 v0.0.1
-* [x] 代码仓库开源至github
 * [x] 分组件打包(按需引入组件) v0.0.12
 * [ ] 组件Accessibility
 * [ ] 组件开发脚手架
